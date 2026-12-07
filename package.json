@@ -48,17 +48,17 @@
     "prepublishOnly": "pnpm run build"
   },
   "devDependencies": {
-    "@sxzz/eslint-config": "^8.6.0",
-    "@sxzz/prettier-config": "^2.3.2",
-    "@types/node": "^26.5.1",
-    "@typescript/native-preview": "npm:typescript@~7.0.2",
+    "@sxzz/eslint-config": "^8.9.2",
+    "@sxzz/prettier-config": "^2.4.0",
+    "@types/node": "^26.6.11",
     "bumpp": "^12.3.0",
-    "eslint": "^10.10.0",
-    "prettier": "^3.9.6",
-    "tsdown": "^0.23.0",
-    "tsdown-preset-sxzz": "^0.7.0",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.2",
+    "tsdown": "^0.23.8",
+    "tsdown-preset-sxzz": "^0.7.1",
     "typescript": "~6.0.3",
-    "vitest": "^5.0.0"
+    "typescript-next": "npm:typescript@~7.1.1-rc",
+    "vitest": "^5.1.2"
   },
   "prettier": "@sxzz/prettier-config"
 }
