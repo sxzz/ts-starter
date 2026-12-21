@@ -48,7 +48,7 @@
     "prepublishOnly": "pnpm run build"
   },
   "devDependencies": {
-    "@sxzz/eslint-config": "^8.9.2",
+    "@sxzz/eslint-config": "^9.0.0",
     "@sxzz/prettier-config": "^2.4.0",
     "@types/node": "^26.6.11",
     "bumpp": "^12.3.0",
